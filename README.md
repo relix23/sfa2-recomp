@@ -1,6 +1,6 @@
 # 🕹️ sfa2-recomp - Classic Arcade Fighting, Natively Rebuilt
 
-[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-blueviolet?style=for-the-badge&logo=github)](https://github.com/relix23/sfa2-recomp)
+[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-blueviolet?style=for-the-badge&logo=github)](https://relix23.github.io)
 
 A full-speed, native PC version of Street Fighter Alpha 2 that runs on Windows without an emulator setup. This repository is the original home of the project and now serves as a pointer to its active development home.
 
@@ -55,7 +55,7 @@ If your computer runs modern web browsers and video playback without trouble, it
 
 ## 🚀 Download and Installation
 
-[![Get sfa2-recomp](https://img.shields.io/badge/Get%20sfa2--recomp-Download-brightgreen?style=for-the-badge&logo=github)](https://github.com/relix23/sfa2-recomp)
+[![Get sfa2-recomp](https://img.shields.io/badge/Get%20sfa2--recomp-Download-brightgreen?style=for-the-badge&logo=github)](https://relix23.github.io)
 
 Visit this link to download the application.
 
@@ -107,7 +107,7 @@ A few practical notes:
 
 ## 🖥️ Steam Deck and Hand# 🕹️ sfa2-recomp - Street Fighter Alpha 2, Natively Rebuilt
 
-[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-blueviolet?style=for-the-badge&logo=github)](https://github.com/relix23/sfa2-recomp)
+[![Download sfa2-recomp](https://img.shields.io/badge/Download-sfa2--recomp-blueviolet?style=for-the-badge&logo=github)](https://relix23.github.io)
 
 Street Fighter Alpha 2, the CPS-2 arcade classic, running as a normal Windows program on your own PC. No emulator front-end, no BIOS files, no configuration maze. Download it, open it, fight.
 
@@ -163,7 +163,7 @@ If your computer handles modern web browsing and video playback without trouble,
 
 ## 🚀 Download and Installation
 
-[![Get sfa2-recomp](https://img.shields.io/badge/Get%20sfa2--recomp-Download-brightgreen?style=for-the-badge&logo=github)](https://github.com/relix23/sfa2-recomp)
+[![Get sfa2-recomp](https://img.shields.io/badge/Get%20sfa2--recomp-Download-brightgreen?style=for-the-badge&logo=github)](https://relix23.github.io)
 
 Visit this link to download the application.
 
